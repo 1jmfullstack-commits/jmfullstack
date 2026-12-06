@@ -42,7 +42,7 @@ const translations = {
 
     serviceBots: "Integrations & Payments",
     serviceBotsDesc:
-      "Stripe, third-party APIs, automation flows and structured integrations done properly.",
+      "Payment gateways, third-party APIs, Meta Ads tracking, Google SEO and analytics, email, WhatsApp and business automation integrations.",
 
     serviceSaas: "Professional Deployment",
     serviceSaasDesc:
@@ -75,7 +75,7 @@ const translations = {
     aboutTag: "About the Studio",
     aboutTitle: "Execution-focused engineering team",
     aboutDescription:
-      "JM Fullstack is a product engineering studio specialized in MVP development and scalable digital systems. We work with founders who need speed without sacrificing technical structure. Not a corporate agency. Not a solo freelancer. A focused execution partner.",
+      "JM Fullstack is a product engineering studio specialized in MVP development and scalable digital systems. We work with founders who need speed without sacrificing technical structure. A focused engineering partner for development, integrations and ongoing product evolution.",
     aboutStat1: "MVPs Delivered",
     aboutStat2: "Clients",
     aboutStat3: "Technologies",
@@ -172,7 +172,7 @@ const translations = {
 
     serviceBots: "Integraciones & Pagos",
     serviceBotsDesc:
-      "Stripe, APIs externas, automatizaciones y flujos correctamente estructurados.",
+      "Pasarelas de pago, APIs externas, seguimiento de Meta Ads, SEO y analítica de Google, email, WhatsApp y automatización de procesos.",
 
     serviceSaas: "Deploy Profesional",
     serviceSaasDesc:
@@ -205,7 +205,7 @@ const translations = {
     aboutTag: "Sobre el Estudio",
     aboutTitle: "Equipo de ingeniería enfocado en ejecución",
     aboutDescription:
-      "JM Fullstack es un estudio de desarrollo especializado en MVPs y sistemas digitales escalables. Trabajamos con founders que necesitan velocidad sin sacrificar estructura técnica. No somos agencia corporativa ni freelancer aislado: somos un partner de ejecución enfocado en resultados.",
+      "JM Fullstack es un estudio de desarrollo especializado en MVPs y sistemas digitales escalables. Trabajamos con founders que necesitan velocidad sin sacrificar estructura técnica. Somos un partner técnico enfocado en desarrollo, integraciones y evolución continua de productos.",
     aboutStat1: "MVPs Entregados",
     aboutStat2: "Clientes",
     aboutStat3: "Tecnologías",
