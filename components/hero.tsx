@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button"
 import { ArrowRight, Mail } from "lucide-react"
 
 export function Hero() {
-  const { t } = useI18n()
+  const { t, locale } = useI18n()
 
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-16">
@@ -27,14 +27,14 @@ export function Hero() {
 
           {/* Heading */}
           <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.1] text-balance">
-            <span className="text-foreground">{t("heroTitle")}</span>
+            <span className="text-foreground">{locale === "es" ? "Construimos negocios digitales." : "We build digital businesses."}</span>
             <br />
-            <span className="text-primary">{t("heroTitleAccent")}</span>
+            <span className="text-primary">{locale === "es" ? "De la idea al mercado." : "From idea to market."}</span>
           </h1>
 
           {/* Description */}
           <p className="mt-6 max-w-2xl text-lg md:text-xl text-muted-foreground leading-relaxed text-pretty">
-            {t("heroDescription")}
+            {locale === "es" ? "Desarrollamos plataformas, marketplaces y sistemas comerciales que conectan tecnología con oportunidades de negocio reales." : "We develop platforms, marketplaces and commercial systems that connect technology with real business opportunities."}
           </p>
 
           {/* CTAs */}
@@ -44,8 +44,8 @@ export function Hero() {
               size="lg"
               className="bg-primary text-primary-foreground hover:bg-primary/90 text-base px-8 h-12"
             >
-              <a href="/diagnostico">
-                {t("heroCta1")}
+              <a href="#projects">
+                {locale === "es" ? "Conocé nuestros proyectos" : "Explore our projects"}
                 <ArrowRight className="ml-2 size-4" />
               </a>
             </Button>
